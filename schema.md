@@ -16,6 +16,7 @@
 | column name | data type | details |
 | ---------- | --------- | --------|
 | `id` | integer | not null, primary key |
+| `organizer_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
 | `location` | string | not null |
 | `start_date` | datetime | not null |
