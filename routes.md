@@ -25,7 +25,7 @@
 * `DELETE /api/bookmarks/:bookmard_id` - remove a bookmark
 
 ## Frontend Routes 
-* `/` - dashboard/homepage
+* `/` - dashboard/homepage, shows event index
 * `/login`
 * `/signup`
 * `/users/:userId` - user profile, shows current user's bookmarks, registrations and organized events
