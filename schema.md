@@ -26,6 +26,7 @@
 | `category` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `organizer_id` references `users`
 * event model validates `category` inclusion in pre-determined array of categories
 
 ## tickets
