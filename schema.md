@@ -51,7 +51,6 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 * `ticket_id` references `tickets`
-* index on `[:user_id, :ticket_id], unique: true`
 
 ## bookmarks
 | column name | data type | details |
