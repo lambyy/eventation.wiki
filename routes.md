@@ -6,7 +6,6 @@
 
 ### `sessions`
 * `POST /api/session` - sign in
-* `GET /api/session/:user_id` - returns current user information
 * `DELETE /api/session` - sign out
 
 ### `events`
@@ -17,12 +16,12 @@
 * `DELETE /api/events/:event_id` - remove an event
 
 ### `registrations`
-* `POST /api/registrations` - create a new registration
-* `DELETE /api/registrations` - remove a registration
+* `POST /api/event/:event_id/registrations` - create a new registration
+* `DELETE /api/registrations/:registration_id` - remove a registration
 
 ### `bookmarks`
 * `POST /api/bookmarks` - create a new bookmark
-* `DELETE /api/bookmarks/:bookmard_id` - remove a bookmark
+* `DELETE /api/bookmarks/:bookmark_id` - remove a bookmark
 
 ## Frontend Routes 
 * `/` - dashboard/homepage, shows event index
@@ -33,5 +32,6 @@
 * `/events/new` - create an event
 * `/events/:event_id` - event show
 * `/events/:event_id/edit` - update an event
+* `/events/:event_id/registrations/new` - create a registration
 
  
