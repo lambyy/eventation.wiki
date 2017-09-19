@@ -48,7 +48,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Invalid credentials"],
+    session: ["Invalid credentials"],
     eventForm: ["Event title cannot be blank"],
   },
   session: {
