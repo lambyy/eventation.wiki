@@ -39,7 +39,7 @@
 | `price` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `event_id` reference `events`
+* `event_id` references `events`
 
 ## registrations
 | column name | data type | details |
