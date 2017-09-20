@@ -2,7 +2,7 @@ Welcome to the eventation wiki!
 
 # Eventation Proposal
 
-[Eventation]() (this link doesn't work yet)
+[Eventation](https://eventation.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
