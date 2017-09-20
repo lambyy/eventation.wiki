@@ -44,4 +44,4 @@
 ## Session
 * `SessionFormContainer` + `SessionForm`
     * Route: `/#/login` and `/#/signup`
-    * State: `errors.session`,
+    * State: `session`, `errors.session`,
