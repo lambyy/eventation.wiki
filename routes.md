@@ -25,13 +25,13 @@
 
 ## Frontend Routes 
 * `/` - dashboard/homepage, shows event index
-* `/login`
-* `/signup`
-* `/users/:userId` - user profile, shows current user's bookmarks, registrations and organized events
+* `/login` - auth route
+* `/signup` - auth route
+* `/users/:userId` - user profile, shows current user's bookmarks, registrations and organized events, protected route
 * `/events/browse` - event index filtered by category, etc
-* `/events/new` - create an event
+* `/events/new` - create an event, protected route
 * `/events/:event_id` - event show
-* `/events/:event_id/edit` - update an event
-* `/events/:event_id/registrations/new` - create a registration
+* `/events/:event_id/edit` - update an event, protected route
+* `/events/:event_id/registrations/new` - create a registration, protected route
 
  
