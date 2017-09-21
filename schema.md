@@ -24,6 +24,7 @@
 | `image_url` | string | not null |
 | `description` | string | not null |
 | `category` | string | not null |
+| `event_type` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `organizer_id` references `users`
