@@ -4,6 +4,7 @@
     events: {
       1: {
           id: 1,
+          organizer_id: 1,
           title: "Ramen Cooking Class", 
           location: "100 Van Ness Ave, San Francisco, CA, 94100",
           state_date: "2017-10-17 4:00 PST",
