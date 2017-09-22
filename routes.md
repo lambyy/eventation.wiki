@@ -30,8 +30,8 @@
 * `/users/:userId` - user profile, shows current user's bookmarks, registrations and organized events, protected route
 * `/events/browse` - event index filtered by category, etc
 * `/events/new` - create an event, protected route
-* `/events/:event_id` - event show
-* `/events/:event_id/edit` - update an event, protected route
-* `/events/:event_id/registrations/new` - create a registration, protected route
+* `/events/:eventId` - event show
+* `/events/:eventId/edit` - update an event, protected route
+* `/events/:eventId/registrations/new` - create a registration, protected route
 
  
