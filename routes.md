@@ -11,8 +11,8 @@
 ### `events`
 * `GET /api/events` - returns relevant events (filtered by `data`/`params`)
 * `GET /api/events/:event_id` - returns a specific event
-* `POST /api/events` - creates a new event
-* `PATCH /api/events/:event_id` - edit an event
+* `POST /api/events` - creates a new event and its tickets
+* `PATCH /api/events/:event_id` - edit an event and its tickets
 * `DELETE /api/events/:event_id` - remove an event
 
 ### `registrations`
