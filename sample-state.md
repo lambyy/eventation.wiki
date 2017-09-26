@@ -31,18 +31,17 @@
         name: "Early-bird Special",
         quantity: 5,
         price 30
-      }
-    },
-    users: {
-      3: {
-        id: 3,
-        email: "lambyy@gmail.com",
-        first_name: "Betty",
-        last_name: "Lam",
-        registered_events: [1],
-        organized_events: [],
-        bookmarked_events: [1]
       },
+      // more tickets
+    },
+    registrations: {
+      4: {
+        id: 4,
+        ticket_id: 1,
+        num_tickets: 1,
+        event_id: 1
+      },
+      // more registrations
     }
   },
   ui: {
@@ -55,8 +54,12 @@
   session: {
     currentUser: {
       id: 3,
+      email: "lambyy@gmail.com",
       first_name: "Betty",
-      last_name: "Lam"
+      last_name: "Lam",
+      registered_events: [1],
+      organized_events: [],
+      bookmarked_events: [1]
     }
   }
 }
