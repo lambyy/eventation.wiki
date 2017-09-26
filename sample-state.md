@@ -57,7 +57,7 @@
       email: "lambyy@gmail.com",
       first_name: "Betty",
       last_name: "Lam",
-      registerations: [4],
+      registrations: [4],
       organized_events: [],
       bookmarked_events: [1]
     }
