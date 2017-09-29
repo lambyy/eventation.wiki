@@ -28,7 +28,7 @@
       2: {
         id: 2,
         event_id: 2,
-        name: "Early-bird Special",
+        name: "Regular",
         quantity: 5,
         price 30
       },
@@ -38,6 +38,7 @@
       4: {
         id: 4,
         ticket_id: 1,
+        name: "Early-bird Special",
         num_tickets: 1,
         event_id: 1
       },
@@ -57,8 +58,6 @@
       email: "lambyy@gmail.com",
       first_name: "Betty",
       last_name: "Lam",
-      registrations: [4],
-      organized_events: [],
       bookmarked_events: [1]
     }
   }
