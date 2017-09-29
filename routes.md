@@ -27,11 +27,11 @@
 * `/` - dashboard/homepage, shows event index
 * `/login` - auth route
 * `/signup` - auth route
-* `/users/:userId` - user profile, shows current user's bookmarks, registrations and organized events, protected route
+* `/profile/:filter` - user profile, shows current user's bookmarks, registrations and organized events, protected route
 * `/events/browse` - event index filtered by category, etc
 * `/events/create` - create an event, protected route
 * `/events/:eventId` - event show
 * `/events/:eventId/edit` - update an event, protected route
-* `/events/:eventId/registrations/new` - create a registration, protected route
+* `/events/:eventId/` - registration modal - create a registration, protected
 
  
